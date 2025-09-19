@@ -1,0 +1,42 @@
+import React from "react";
+import PollOption from "./PollOption";
+
+function PollContainer() {
+  return (
+    <div className="w-full max-w-3xl px-6">
+      <h2 className="text-xl font-semibold mb-6">Question</h2>
+
+      <div className="bg-white border border-purple-200 rounded-xl shadow-sm">
+        <div className="bg-gray-800/90 text-white rounded-tl-lg rounded-tr-lg px-5 py-4">
+          <h3 className="text-sm font-semibold">
+            Which planet is known as the Red Planet?
+          </h3>
+        </div>
+
+        <div className="p-6 space-y-4">
+          <PollOption index={1} label="Mars" percent={75} highlighted />
+          <PollOption index={2} label="Venus" percent={5} />
+          <PollOption index={3} label="Jupiter" percent={5} />
+          <PollOption index={4} label="Saturn" percent={15} />
+        </div>
+      </div>
+
+      <div className="mt-10 flex justify-end">
+        <button className="inline-flex items-center gap-3 bg-gradient-to-r from-purple-500 to-indigo-500 text-white px-6 py-3 rounded-full shadow-lg hover:scale-105 transition">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M12 5v14M5 12h14"
+              stroke="white"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+          <span className="font-medium">+ Ask a new question</span>
+        </button>
+      </div>
+    </div>
+  );
+}
+
+export default PollContainer;
